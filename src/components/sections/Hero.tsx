@@ -67,8 +67,8 @@ export default function Hero() {
         >
           <div className="relative aspect-square overflow-hidden rounded-[2.5rem] shadow-2xl shadow-brown/20 sm:rounded-[3rem]">
             <SafeImage
-              src="https://images.pexels.com/photos/20526713/pexels-photo-20526713.jpeg?cs=srgb&fm=jpg&w=1600"
-              alt="Beautifully decorated custom cookies featuring hand-piped initials and a special date"
+              src="https://lud4dxrhl8qgq9o4.public.blob.vercel-storage.com/images/gender-reveal/boots-or-bows.jpeg"
+              alt="Boots or Bows gender reveal custom decorated cookies"
               fill
               priority
               sizes="(max-width: 1024px) 90vw, 45vw"

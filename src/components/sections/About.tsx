@@ -27,7 +27,7 @@ export default function About() {
         >
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-xl shadow-brown/15">
             <SafeImage
-              src="https://images.pexels.com/photos/4149025/pexels-photo-4149025.jpeg?w=1200"
+              src="/aboutMe.png"
               alt="A friendly baker pulling a tray of freshly baked cookies from the oven in a bright kitchen"
               fill
               sizes="(max-width: 1024px) 90vw, 45vw"
